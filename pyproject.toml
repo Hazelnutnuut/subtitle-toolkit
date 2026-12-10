@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-toolkit"
+version = "0.1.0"
+description = "Convert, re-time, clean and QA-check subtitle files for localization workflows"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Hazel Hanzhang Chen" }]
+dependencies = []
+
+[project.scripts]
+subtk = "subtitle_toolkit.cli:main"
+
+[tool.setuptools]
+packages = ["subtitle_toolkit"]
